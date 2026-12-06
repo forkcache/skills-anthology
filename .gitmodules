@@ -190,3 +190,7 @@
 	path = iiimabbie-skills
 	url = https://github.com/iiimabbie/skills.git
 	branch = main
+[submodule "fabricioctelles-skills"]
+	path = fabricioctelles-skills
+	url = https://github.com/fabricioctelles/skills.git
+	branch = main
