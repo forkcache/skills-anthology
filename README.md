@@ -62,6 +62,7 @@ git submodule update --remote --merge
 |-------|----------|------|
 | [architecture-diagram-generator](https://github.com/Cocoon-AI/architecture-diagram-generator) | `architecture-diagram-generator/architecture-diagram` | 將自然語言架構描述轉為暗色主題 HTML 圖表，支援 PNG/PDF 匯出 |
 | [archify](https://github.com/tt-a1i/archify) | `archify/archify` | 將任何想法、計畫或程式碼庫轉為美觀的互動式圖表 —— 支援 Claude Code、Codex 等 Agent，透過自然語言生成可點選探索的架構圖 |
+| [portrait-prompting](https://github.com/iiimabbie/skills/tree/main/portrait-prompting) | `iiimabbie-skills/portrait-prompting` | 人物生圖 prompt —— 換臉套裝、角色自拍與形象表，臉不跑掉的四步檢查 |
 | [diagram-design](https://github.com/cathrynlavery/diagram-design) | `diagram-design/skills/diagram-design` | 編輯級品質圖表（27 種類型），讀取你的網站來適配品牌風格 |
 | [huashu-design](https://github.com/alchaincyf/huashu-design) | `huashu-design` | 一句話出設計 —— iOS 原型、HTML 簡報、動態圖形、資訊圖表、可編輯 PPTX |
 | [huashu-md-html](https://github.com/alchaincyf/huashu-md-html) | `huashu-md-html` | 花叔多向文件流水線 —— 支援任意檔案（PDF/DOCX/PPTX/XLSX/URL）與 Markdown/HTML/出版級 DOCX 無損互轉與視覺設計 |
@@ -92,6 +93,7 @@ git submodule update --remote --merge
 | [i-have-adhd](https://github.com/ayghri/i-have-adhd) | `i-have-adhd/skills/i-have-adhd` | ADHD 友善的 Agent 輸出規範 —— 抑制客套廢話（No 'Hope this helps!'），行動優先、步驟編號、精確時間預估與聚焦單一明確下一步 |
 | [nopua](https://github.com/wuji-labs/nopua) | `nopua` | 反 PUA 技能 —— 以信任取代恐懼驅動，benchmark 顯示比無技能多找 +104% 隱藏 bug |
 | [pua](https://github.com/tanweai/pua) | `pua/skills` | 用企業 PUA/PIP 話術（14 種風格：阿里、字節、Netflix、Musk、Jobs 等）逼迫 AI 窮盡所有方案 |
+| [read-the-room](https://github.com/iiimabbie/skills/tree/main/read-the-room) | `iiimabbie-skills/read-the-room` | 讀空氣 —— 捕捉標點冷熱、言外之意與場合，再決定語氣長度或安靜 |
 
 ### 📚 知識管理
 
@@ -114,3 +116,4 @@ git submodule update --remote --merge
 | [kubernetes-skill](https://github.com/LukasNiessen/kubernetes-skill) | `kubernetes-skill` | 生產級 Kubernetes 技能，以 failure-mode-first 工作流防止幻覺 |
 | [sepia](https://github.com/Nanako0129/sepia) | `sepia/skills` | 基於 StoryScope 的去 AI 味寫作技能 —— 支援虛構故事敘事架構修復與專業散文（PR/Issue/公告/復盤）領域規則，包含 write、review、refactor、recreate 四種操作 |
 | [speak-human-tw](https://github.com/Raymondhou0917/speak-human-tw) | `speak-human-tw` | 繁體中文（台灣）去 AI 味改寫器 —— 偵測 35+ AI 寫作模式，修正中國用法，改寫成人類語氣 |
+| [steam-freebies](https://github.com/iiimabbie/skills/tree/main/steam-freebies) | `iiimabbie-skills/steam-freebies` | Steam 限免序號與歷史低價掃描 —— 每天跑一次，有新的整理一批公告 |

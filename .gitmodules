@@ -186,3 +186,7 @@
 	path = elephant-goldfish-model
 	url = https://github.com/google/elephant-goldfish-model
 	branch = main
+[submodule "iiimabbie-skills"]
+	path = iiimabbie-skills
+	url = https://github.com/iiimabbie/skills.git
+	branch = main
